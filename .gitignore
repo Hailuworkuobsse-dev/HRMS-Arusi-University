@@ -1,0 +1,17 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build output
+dist
+build
+out
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.env*
+!/.env.example
